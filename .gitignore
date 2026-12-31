@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment
+.env
+.env.*
+.venv/
+node_modules/
+__pycache__/
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.keychain
+credentials*
+secrets*
+
+# Local AI settings
+.claude/
+.codex/
+.cursor/
+.gemini/
+.obsidian/
+
+# Internal work and review materials
+private/
+internal/
+drafts/
+backups/
+scan-results/
+*.local.*
+*.log
+*.bak
